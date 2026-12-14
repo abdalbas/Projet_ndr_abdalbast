@@ -196,17 +196,7 @@ Six scénarios ont été simulés, alignés sur le référentiel **MITRE ATT&CK*
 
 Toutes les attaques ont été réalisées **exclusivement dans un laboratoire virtuel isolé**, sur des machines appartenant à l'infrastructure du projet. Ce dépôt est destiné à un usage **éducatif et de recherche**.
 
-## 👤 Auteur et encadrement
 
-**Réalisé par :** Abd Albast Es-Sourdi
-
-**Encadré par :**
-- Pr. Dr. Abdelhadi Zineddine
-- M. Ilyas Belhin
-
-**Membres du jury :** Pr. Eliazidi, Pr. El Boukari, Pr. Dr. Abdelhadi Zineddine
-
-**Établissement :** École Supérieure de Technologie – Béni Mellal, Université Sultan Moulay Slimane (Royaume du Maroc)
 
 ---
 
